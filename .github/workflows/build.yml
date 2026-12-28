@@ -17,7 +17,7 @@ jobs:
           cp main.dart friends/lib/main.dart
           rm -rf friends/test
           cd friends
-          flutter pub add livekit_client
+                    flutter pub add livekit_client pocketbase shared_preferences image_picker http
           M=android/app/src/main/AndroidManifest.xml
           for p in INTERNET RECORD_AUDIO MODIFY_AUDIO_SETTINGS ACCESS_NETWORK_STATE; do
             sed -i "/<application/i <uses-permission android:name=\"android.permission.$p\"/>" $M
